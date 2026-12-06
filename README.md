@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:7c3aed,100:db2777&height=220&section=header&text=Astha%20Thakur&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Scientist&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:27272a,100:52525b&height=220&section=header&text=Astha%20Thakur&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Scientist&descAlignY=60"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Final+Year+BCA+Student;Data+Science+Specialization;Aspiring+Data+Scientist;Turning+Data+Into+Insights" alt="Typing introduction"/>
 
